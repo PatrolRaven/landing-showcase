@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Вектор — демонстрационный сайт команды, которая внедряет мониторинг веб-сервисов.">
+  <meta name="theme-color" content="#101714">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta property="og:title" content="Вектор — мониторинг веб-сервисов">
+  <meta property="og:description" content="Демонстрационный сайт команды мониторинга.">
+  <meta property="og:image" content="preview.webp">
+  <title>Вектор — мониторинг веб-сервисов</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>Вектор</a>
+      <nav aria-label="Основная навигация"><a href="#work">Что делаем</a><a href="#process">Внедрение</a></nav>
+      <a class="top-demo" href="#demo">Демо <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" data-enter>
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <h1>Поймите, где сервис замедлился</h1>
+          <p>Настраиваем мониторинг веб-сервисов. Собираем метрики, журналы и трассировки в одном месте, чтобы дежурный инженер знал, с чего начать разбор сбоя.</p>
+          <a class="button" href="#demo">Открыть демо <span aria-hidden="true">↘</span></a>
+        </div>
+        <section class="console" id="demo" aria-labelledby="demo-title">
+          <div class="console-head">
+            <div><p>Среда / демо</p><h2 id="demo-title">API заказов</h2></div>
+            <span class="status" id="status"><i aria-hidden="true"></i> В норме</span>
+          </div>
+          <fieldset class="switch" hidden>
+            <legend>Состояние сервиса</legend>
+            <div>
+              <label><input id="normal" type="radio" name="state" value="normal" checked> <span>Штатно</span></label>
+              <label><input id="incident" type="radio" name="state" value="incident"> <span>Сбой</span></label>
+            </div>
+          </fieldset>
+          <div class="metrics">
+            <div><span>Задержка p95</span><strong id="latency">184 <small>мс</small></strong></div>
+            <div><span>Ответы 5xx</span><strong id="errors">0,2<small>%</small></strong></div>
+            <div><span>Запросы</span><strong id="traffic">326 <small>/ мин</small></strong></div>
+          </div>
+          <div class="plot">
+            <div class="plot-head"><span>p95 за последний час</span><span>1 600 мс</span></div>
+            <svg id="chart" viewBox="0 0 480 116" preserveAspectRatio="none" role="img" aria-label="Задержка остаётся около 180 миллисекунд">
+              <defs><linearGradient id="signal-fill" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".28"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+              <path class="grid" d="M0 16H480 M0 48H480 M0 80H480 M0 112H480 M120 0V116 M240 0V116 M360 0V116"/>
+              <path id="area" fill="url(#signal-fill)" d="M0 100 L32 97 64 101 96 96 128 99 160 95 192 98 224 99 256 94 288 98 320 96 352 99 384 95 416 99 448 97 480 98 V116 H0 Z"/>
+              <polyline id="line" points="0,100 32,97 64,101 96,96 128,99 160,95 192,98 224,99 256,94 288,98 320,96 352,99 384,95 416,99 448,97 480,98"/>
+            </svg>
+            <div class="axis"><span>12:00</span><span>12:20</span><span>12:40</span><span>13:00</span></div>
+          </div>
+          <p class="diagnosis" id="diagnosis" aria-live="polite">Задержка и доля ошибок в пределах порога.</p>
+        </section>
+      </div>
+    </section>
+    <section class="work" id="work">
+      <div class="wrap work-grid">
+        <h2>От сигнала до причины</h2>
+        <dl class="services">
+          <div><dt>Метрики</dt><dd>Показывают, когда выросли задержка, доля ошибок или нагрузка.</dd></div>
+          <div><dt>Журналы</dt><dd>Сохраняют контекст ошибки: маршрут, код ответа и идентификатор запроса.</dd></div>
+          <div><dt>Трассировки</dt><dd>Помогают найти медленный участок запроса между сервисами и базой.</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="process" id="process">
+      <div class="wrap">
+        <h2>Сначала один маршрут</h2>
+        <ol class="steps">
+          <li><span>01</span><h3>Выбираем сценарий</h3><p>Начинаем с действия, которое важно пользователю: например, оформление заказа.</p></li>
+          <li><span>02</span><h3>Собираем сигнал</h3><p>Настраиваем метрики, собираем нормальный профиль нагрузки и определяем пороги.</p></li>
+          <li><span>03</span><h3>Проверяем реакцию</h3><p>В тестовой среде разбираем сбой и записываем последовательность действий для дежурного.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="brief" id="brief">
+      <div class="wrap work-grid">
+        <h2>Что взять на первую встречу</h2>
+        <div><p>Схему сервисов, пример недавнего сбоя и список инструментов, которые уже собирают данные.</p><a href="#demo">Вернуться к демо <span aria-hidden="true">↑</span></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><strong>Вектор</strong><span>Демонстрационный проект PatrolRaven</span><a href="../">Все работы ↗</a></footer>
+</body>
+</html>

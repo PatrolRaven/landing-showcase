@@ -1,0 +1,6 @@
+node_modules/
+.taste-skill/
+.impeccable/*
+!.impeccable/config.json
+.qa-output/
+_site/

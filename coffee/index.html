@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тёплый круг — кофейня с выпечкой</title>
+  <meta name="description" content="Меню кофейни «Тёплый круг»: эспрессо, фильтр, сезонные напитки и выпечка.">
+  <meta name="theme-color" content="#f6f0e5">
+  <meta name="page-type" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Тёплый круг — кофейня с выпечкой">
+  <meta property="og:description" content="Эспрессо, фильтр, сезонные напитки и выпечка.">
+  <meta property="og:image" content="assets/hero.webp">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./" aria-label="Тёплый круг, главная">
+        <img src="mark.svg" alt="" width="33" height="33">
+        <span>Тёплый круг</span>
+      </a>
+      <nav aria-label="По странице">
+        <a href="#menu">Меню</a>
+        <a href="#season">Сезонное</a>
+        <a href="#cafe">О кофейне</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" data-enter aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Тёплый <em>круг</em></h1>
+        <p class="hero-intro">Кофейня с выпечкой. Возьмите эспрессо с собой или сядьте у окна с чашкой фильтра и тёплой булочкой.</p>
+        <a class="button" href="#menu">Посмотреть меню <span aria-hidden="true">↘</span></a>
+      </div>
+      <picture class="hero-picture">
+        <source media="(max-width: 700px)" srcset="assets/hero-small.webp" width="576" height="382">
+        <img src="assets/hero.webp" alt="Бариста за стойкой кофейни в тёплом свете" width="762" height="506" fetchpriority="high">
+      </picture>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap menu-layout">
+        <div class="menu-heading">
+          <h2 id="menu-title">Меню</h2>
+          <p>К кофе с молоком можно выбрать овсяное. Выпечку подаём тёплой.</p>
+        </div>
+        <fieldset class="menu-picker">
+          <legend class="sr-only">Категория меню</legend>
+          <div class="categories">
+            <label><input id="category-classic" type="radio" name="category" value="classic" checked><span>Классика</span></label>
+            <label><input id="category-filter" type="radio" name="category" value="filter"><span>Фильтр и чай</span></label>
+            <label><input id="category-bakery" type="radio" name="category" value="bakery"><span>Выпечка</span></label>
+          </div>
+          <div class="menu-panel menu-classic" id="menu-classic">
+            <h3 class="sr-only">Классика</h3>
+            <dl class="menu-list">
+              <div><dt>Эспрессо</dt><dd class="price">160 ₽</dd><dd class="ingredients">Двойная порция · 40 мл</dd></div>
+              <div><dt>Капучино</dt><dd class="price">230 ₽</dd><dd class="ingredients">Эспрессо, молоко и плотная пенка · 200 мл</dd></div>
+              <div><dt>Флэт уайт</dt><dd class="price">260 ₽</dd><dd class="ingredients">Двойной эспрессо и молоко · 180 мл</dd></div>
+              <div><dt>Латте</dt><dd class="price">250 ₽</dd><dd class="ingredients">Эспрессо и молоко · 300 мл</dd></div>
+            </dl>
+          </div>
+          <div class="menu-panel menu-filter" id="menu-filter">
+            <h3 class="sr-only">Фильтр и чай</h3>
+            <dl class="menu-list">
+              <div><dt>Фильтр-кофе</dt><dd class="price">190 ₽</dd><dd class="ingredients">Чёрный кофе из капельной кофеварки · 250 мл</dd></div>
+              <div><dt>Воронка</dt><dd class="price">280 ₽</dd><dd class="ingredients">Чёрный кофе ручного заваривания · 250 мл</dd></div>
+              <div><dt>Эрл грей</dt><dd class="price">220 ₽</dd><dd class="ingredients">Чёрный чай с бергамотом · 400 мл</dd></div>
+              <div><dt>Мята и яблоко</dt><dd class="price">240 ₽</dd><dd class="ingredients">Травяной настой с сушёным яблоком · 400 мл</dd></div>
+            </dl>
+          </div>
+          <div class="menu-panel menu-bakery" id="menu-bakery">
+            <h3 class="sr-only">Выпечка</h3>
+            <dl class="menu-list">
+              <div><dt>Круассан</dt><dd class="price">190 ₽</dd><dd class="ingredients">Слоёное тесто на сливочном масле</dd></div>
+              <div><dt>Булочка с корицей</dt><dd class="price">210 ₽</dd><dd class="ingredients">Сдобное тесто, корица и тростниковый сахар</dd></div>
+              <div><dt>Лимонный кекс</dt><dd class="price">220 ₽</dd><dd class="ingredients">Лимонная цедра и сахарная глазурь</dd></div>
+              <div><dt>Печенье с шоколадом</dt><dd class="price">150 ₽</dd><dd class="ingredients">Песочное тесто и кусочки тёмного шоколада</dd></div>
+            </dl>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <section class="season-section" id="season" aria-labelledby="season-title">
+      <div class="wrap season-layout">
+        <div class="season-photo">
+          <img src="assets/seasonal.webp" alt="Стакан эспрессо-тоника со льдом, апельсиновой цедрой и веточкой розмарина на бордовом столе" width="762" height="506" loading="lazy">
+        </div>
+        <div class="season-copy">
+          <h2 id="season-title">Апельсиновый <em>эспрессо-тоник</em></h2>
+          <p>На лёд наливаем тоник, апельсиновый сироп и порцию эспрессо. В стакан кладём свежую цедру и веточку розмарина.</p>
+          <p class="serving"><span>300 мл</span><strong>310 ₽</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cafe-section wrap" id="cafe" aria-labelledby="cafe-title">
+      <div class="cafe-copy">
+        <h2 id="cafe-title">У окна<br>или у стойки</h2>
+        <p>Большой стол у окна подойдёт для разговора, а у стойки можно выпить эспрессо, если спешите.</p>
+        <dl class="hours">
+          <div><dt>Будни</dt><dd>08:00–20:00</dd></div>
+          <div><dt>Выходные</dt><dd>09:00–20:00</dd></div>
+        </dl>
+      </div>
+      <div class="cafe-photo">
+        <img src="assets/space.webp" alt="Места у окна в кофейне" width="762" height="506" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p>Демонстрационный сайт вымышленной кофейни. Меню, цены и часы работы условные.</p>
+      <a href="../">Все работы PatrolRaven <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>

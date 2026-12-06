@@ -1,0 +1,15 @@
+{
+  "name": "patrolraven-landing-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "preview": "node qa/preview.mjs",
+    "check": "node qa/check.mjs",
+    "screenshots": "node qa/check.mjs --screenshots",
+    "kwork": "node qa/kwork.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.65.2"
+  }
+}

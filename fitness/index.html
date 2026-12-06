@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6fa">
+  <meta name="description" content="Темп — фитнес-студия с занятиями по силовым тренировкам, функциональной подготовке и мобильности. Посмотрите демонстрационное расписание.">
+  <meta name="page-type" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Темп — студия групповых тренировок">
+  <meta property="og:description" content="Силовые, функциональные и занятия на мобильность. Выберите тренировку в расписании.">
+  <meta property="og:image" content="assets/hero.webp">
+  <title>Темп — студия групповых тренировок</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/roboto-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержанию</a>
+  <header class="top" id="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#top" aria-label="Темп, в начало страницы"><span class="brand-mark" aria-hidden="true"></span>ТЕМП</a>
+      <nav class="navigation" aria-label="Основная навигация">
+        <a href="#classes">Тренировки</a>
+        <a href="#team">Тренеры</a>
+      </nav>
+      <a class="top-action" href="#schedule">Расписание <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-title" data-enter>
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <h1 id="hero-title">Фитнес<br>в своём<br>темпе<span>.</span></h1>
+          <p class="hero-description">Групповые силовые занятия, интервальные круги и упражнения на подвижность. Выберите тренировку под свой уровень.</p>
+          <a class="button" href="#schedule">Выбрать тренировку <span aria-hidden="true">↓</span></a>
+        </div>
+        <picture class="hero-photo">
+          <source media="(max-width: 640px)" srcset="assets/hero-small.webp" width="576" height="382">
+          <source media="(max-width: 750px)" srcset="assets/hero.webp" width="762" height="506">
+          <img src="assets/hero-tall.webp" width="1000" height="1500" alt="Спортсменка выполняет выпад с гантелью" fetchpriority="high">
+        </picture>
+      </div>
+    </section>
+
+    <section class="formats" id="classes" aria-labelledby="formats-title">
+      <div class="wrap formats-layout">
+        <div class="formats-heading">
+          <h2 id="formats-title">Что<br>тренируем</h2>
+          <p>Три формата с разной нагрузкой. На первом занятии тренер помогает подобрать вес и темп.</p>
+        </div>
+        <dl class="format-list">
+          <div class="format-row">
+            <dt><span class="format-mark mark-strength" aria-hidden="true"></span>Сила</dt>
+            <dd>Приседания, тяги и жимы с гантелями. Между подходами есть время отдохнуть и разобрать технику.</dd>
+          </div>
+          <div class="format-row">
+            <dt><span class="format-mark mark-interval" aria-hidden="true"></span>Интервалы</dt>
+            <dd>Круг из упражнений на разные группы мышц. Короткие отрезки работы чередуются с паузами.</dd>
+          </div>
+          <div class="format-row">
+            <dt><span class="format-mark mark-mobility" aria-hidden="true"></span>Мобильность</dt>
+            <dd>Плавные движения на подвижность плеч, грудного отдела и бёдер. Амплитуду выбираете по ощущениям.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="schedule" id="schedule" aria-labelledby="schedule-title">
+      <div class="wrap schedule-inner">
+        <div class="schedule-heading">
+          <h2 id="schedule-title">Расписание</h2>
+          <p>Выберите день и откройте занятие, чтобы посмотреть продолжительность и уровень нагрузки.</p>
+        </div>
+        <div class="week">
+          <fieldset class="days">
+            <legend>День недели</legend>
+            <div class="day-controls">
+              <span><input type="radio" name="day" id="day-mon" checked aria-controls="classes-mon"><label for="day-mon" aria-label="Понедельник">Пн</label></span>
+              <span><input type="radio" name="day" id="day-tue" aria-controls="classes-tue"><label for="day-tue" aria-label="Вторник">Вт</label></span>
+              <span><input type="radio" name="day" id="day-wed" aria-controls="classes-wed"><label for="day-wed" aria-label="Среда">Ср</label></span>
+              <span><input type="radio" name="day" id="day-thu" aria-controls="classes-thu"><label for="day-thu" aria-label="Четверг">Чт</label></span>
+              <span><input type="radio" name="day" id="day-fri" aria-controls="classes-fri"><label for="day-fri" aria-label="Пятница">Пт</label></span>
+              <span><input type="radio" name="day" id="day-sat" aria-controls="classes-sat"><label for="day-sat" aria-label="Суббота">Сб</label></span>
+              <span><input type="radio" name="day" id="day-sun" aria-controls="classes-sun"><label for="day-sun" aria-label="Воскресенье">Вс</label></span>
+            </div>
+          </fieldset>
+          <div class="week-results">
+            <div class="day-panel" id="classes-mon">
+              <h3>Понедельник</h3>
+              <details>
+                <summary><time datetime="08:30">08:30</time><span>Мобильность</span><span class="class-coach">Ольга</span></summary>
+                <p>45 минут · Любой уровень. Плавная разминка для плеч, спины и бёдер.</p>
+              </details>
+              <details>
+                <summary><time datetime="19:00">19:00</time><span>Сила</span><span class="class-coach">Максим</span></summary>
+                <p>55 минут · Начальный уровень. Осваиваем присед и тягу с гантелями.</p>
+              </details>
+            </div>
+            <div class="day-panel" id="classes-tue">
+              <h3>Вторник</h3>
+              <details>
+                <summary><time datetime="18:30">18:30</time><span>Интервалы</span><span class="class-coach">Максим</span></summary>
+                <p>45 минут · Средний уровень. Круги с гантелями и собственным весом.</p>
+              </details>
+              <details>
+                <summary><time datetime="20:00">20:00</time><span>Мобильность</span><span class="class-coach">Ольга</span></summary>
+                <p>45 минут · Любой уровень. Упражнения на подвижность плеч и грудного отдела.</p>
+              </details>
+            </div>
+            <div class="day-panel" id="classes-wed">
+              <h3>Среда</h3>
+              <details>
+                <summary><time datetime="09:00">09:00</time><span>Сила</span><span class="class-coach">Максим</span></summary>
+                <p>55 минут · Начальный уровень. Разбираем выпады, тягу и жим.</p>
+              </details>
+              <details>
+                <summary><time datetime="19:00">19:00</time><span>Интервалы</span><span class="class-coach">Ольга</span></summary>
+                <p>45 минут · Начальный уровень. Работаем в коротких отрезках, прыжки можно заменить шагом.</p>
+              </details>
+            </div>
+            <div class="day-panel" id="classes-thu">
+              <h3>Четверг</h3>
+              <details>
+                <summary><time datetime="08:30">08:30</time><span>Мобильность</span><span class="class-coach">Ольга</span></summary>
+                <p>45 минут · Любой уровень. Движения для голеностопа, бёдер и спины.</p>
+              </details>
+              <details>
+                <summary><time datetime="19:30">19:30</time><span>Сила</span><span class="class-coach">Максим</span></summary>
+                <p>55 минут · Средний уровень. Тяги и жимы в спокойном темпе, с паузами между подходами.</p>
+              </details>
+            </div>
+            <div class="day-panel" id="classes-fri">
+              <h3>Пятница</h3>
+              <details>
+                <summary><time datetime="18:30">18:30</time><span>Интервалы</span><span class="class-coach">Максим</span></summary>
+                <p>45 минут · Средний уровень. В круге чередуем шаги на тумбу, тягу и упражнения на корпус.</p>
+              </details>
+              <details>
+                <summary><time datetime="20:00">20:00</time><span>Мобильность</span><span class="class-coach">Ольга</span></summary>
+                <p>45 минут · Любой уровень. Мягкие движения на подвижность бёдер и грудного отдела.</p>
+              </details>
+            </div>
+            <div class="day-panel" id="classes-sat">
+              <h3>Суббота</h3>
+              <details>
+                <summary><time datetime="10:30">10:30</time><span>Сила</span><span class="class-coach">Максим</span></summary>
+                <p>55 минут · Начальный уровень. Учимся подбирать вес и держать устойчивое положение в приседе.</p>
+              </details>
+              <details>
+                <summary><time datetime="12:00">12:00</time><span>Мобильность</span><span class="class-coach">Ольга</span></summary>
+                <p>45 минут · Любой уровень. Упражнения на повороты корпуса и подвижность бёдер.</p>
+              </details>
+            </div>
+            <div class="day-panel" id="classes-sun">
+              <h3>Воскресенье</h3>
+              <details>
+                <summary><time datetime="11:00">11:00</time><span>Мобильность</span><span class="class-coach">Ольга</span></summary>
+                <p>45 минут · Любой уровень. Начинаем с шагов и наклонов, затем переходим к упражнениям на коврике.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+        <p class="schedule-note">Демонстрационное расписание</p>
+      </div>
+    </section>
+
+    <section class="team" id="team" aria-labelledby="team-title">
+      <div class="wrap">
+        <h2 id="team-title">Тренеры</h2>
+        <div class="portraits">
+          <article class="coach">
+            <img src="assets/coach-one.webp" width="762" height="506" loading="lazy" alt="Портрет Ольги Левиной">
+            <div>
+              <h3>Ольга Левина</h3>
+              <p>Мобильность и интервалы. Показывает, как менять амплитуду, и предлагает варианты упражнений без прыжков.</p>
+            </div>
+          </article>
+          <article class="coach">
+            <img src="assets/coach-two.webp" width="762" height="506" loading="lazy" alt="Портрет Максима Волкова">
+            <div>
+              <h3>Максим Волков</h3>
+              <p>Силовые и интервалы. Помогает подобрать рабочий вес и разбирает технику перед первым подходом.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-layout">
+        <h2 id="visit-title">Первое<br>занятие</h2>
+        <div class="questions">
+          <details open>
+            <summary>С чего начать?</summary>
+            <p>В расписании выбирайте занятие с пометкой «Начальный уровень» или «Любой уровень». Перед разминкой скажите тренеру, что вы впервые в студии.</p>
+          </details>
+          <details>
+            <summary>Что взять с собой?</summary>
+            <p>Футболку, одежду для тренировки, чистые кроссовки и бутылку воды. Коврики и гантели есть в зале.</p>
+          </details>
+          <details>
+            <summary>Когда приходить?</summary>
+            <p>За 10–15 минут до занятия, чтобы переодеться и обсудить нагрузку с тренером.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="Темп, в начало страницы"><span class="brand-mark" aria-hidden="true"></span>ТЕМП</a>
+      <p>Демонстрационный сайт вымышленной фитнес-студии</p>
+      <a href="../">Портфолио PatrolRaven <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>

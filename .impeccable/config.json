@@ -1,0 +1,59 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "coffee/index.html",
+          "construction/index.html",
+          "fitness/index.html",
+          "interior/index.html",
+          "it/index.html"
+        ],
+        "createdAt": "2026-12-06T10:13:43.612Z",
+        "reason": "Agent: rendered wrappers have 16–112 px side gutters at 320 and 1440 px; the flagged shared dividers have visible insets."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "coffee/index.html",
+          "construction/index.html",
+          "interior/index.html"
+        ],
+        "createdAt": "2026-12-06T10:13:43.663Z",
+        "reason": "Agent: the approved construction, coffee and interiors palettes use warm mineral paper, cream menu stock and limestone, respectively."
+      },
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "coffee/index.html"
+        ],
+        "createdAt": "2026-12-06T10:13:43.713Z",
+        "reason": "Agent: the two upright/italic headings reproduce the approved printed cafe menu direction."
+      },
+      {
+        "rule": "organic-clip-path",
+        "value": "*",
+        "files": [
+          "fitness/index.html"
+        ],
+        "createdAt": "2026-12-06T10:13:43.760Z",
+        "reason": "Agent: the flagged 14-vertex polygon is the geometric Temp brand mark, not a crop of a person or photo."
+      },
+      {
+        "rule": "overused-font",
+        "value": "roboto",
+        "files": [
+          "fitness/style.css"
+        ],
+        "createdAt": "2026-12-06T10:13:43.805Z",
+        "reason": "Agent: the flagged files are the local Cyrillic and Latin faces of Roboto Condensed, selected for the fitness poster typography."
+      }
+    ]
+  }
+}
